@@ -47,11 +47,6 @@
     ],
     [
       {
-        "title": "PERFUME JEWELS",
-        "className": "anatomi-kisisel-section--perfume-jewels",
-        "items": ["Vücut Spreyi", "El ve Vücut Kremi", "Duş Jeli"]
-      },
-      {
         "title": "VÜCUT BAKIM",
         "className": "anatomi-kisisel-section--body-care",
         "items": ["Duş Jeli", "El ve Vücut Peelingi Serisi"]
