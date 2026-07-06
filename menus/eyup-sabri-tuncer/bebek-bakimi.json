@@ -1,0 +1,20 @@
+{
+  "fallbackLinks": {},
+  "groups": [
+    {
+      "title": "BEBEK BAKIMI",
+      "className": "anatomi-menu-section--bebek-bakimi",
+      "href": "/bebek-urunleri",
+      "columns": [
+        [
+          "Bebek Şampuanı",
+          "Bebek Losyonu",
+          "Diş Macunu",
+          "Bebek Yağı",
+          "Bebek Kolonyası",
+          "Bebek Çamaşır Yıkama Sıvısı"
+        ]
+      ]
+    }
+  ]
+}

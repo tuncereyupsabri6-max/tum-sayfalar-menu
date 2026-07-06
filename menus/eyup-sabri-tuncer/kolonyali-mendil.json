@@ -1,0 +1,21 @@
+{
+  "fallbackLinks": {},
+  "groups": [
+    {
+      "title": "KOLONYALI MENDİL",
+      "className": "anatomi-menu-section--kolonyali-mendil",
+      "href": "/kolonyali-mendil",
+      "columns": [
+        [
+          "Bodrum Mandalinası Kolonyalı Mendil",
+          "Çeşme Limonu Kolonyalı Mendil",
+          "Japon Kiraz Çiçeği Kolonyalı Mendil",
+          "Klasik Limon Kolonyalı Mendil",
+          "Hawaii Ananas Kolonyalı Mendil",
+          "Okyanus Kolonyalı Mendil",
+          "Verbena & Zinde Limon Kolonyalı Mendil"
+        ]
+      ]
+    }
+  ]
+}

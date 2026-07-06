@@ -10,5 +10,47 @@
     "menuLinkPath": "/kisisel-bakim",
     "layout": "sectioned",
     "dataFile": "kisisel-bakim.json"
+  },
+  {
+    "id": "parfum",
+    "menuLinkPath": "/parfum",
+    "layout": "grouped",
+    "dataFile": "parfum.json"
+  },
+  {
+    "id": "kolonyali-mendil",
+    "menuLinkPath": "/kolonyali-mendil",
+    "layout": "grouped",
+    "dataFile": "kolonyali-mendil.json"
+  },
+  {
+    "id": "agiz-bakim",
+    "menuLinkPath": "/agiz-bakim",
+    "layout": "grouped",
+    "dataFile": "agiz-bakim.json"
+  },
+  {
+    "id": "bebek-bakimi",
+    "menuLinkPath": "/bebek-urunleri",
+    "layout": "grouped",
+    "dataFile": "bebek-bakimi.json"
+  },
+  {
+    "id": "ev-bakimi",
+    "menuLinkPath": "/ev-bakimi",
+    "layout": "sectioned",
+    "dataFile": "ev-bakimi.json"
+  },
+  {
+    "id": "hediyeler",
+    "menuLinkPath": "/setler",
+    "layout": "grouped",
+    "dataFile": "hediyeler.json"
+  },
+  {
+    "id": "yeni",
+    "menuLinkPath": "/yeni-gelen-urunler",
+    "layout": "grouped",
+    "dataFile": "yeni.json"
   }
 ]

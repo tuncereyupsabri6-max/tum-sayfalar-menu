@@ -1,0 +1,43 @@
+{
+  "fallbackLinks": {},
+  "groups": [
+    {
+      "title": "DİŞ MACUNLARI",
+      "className": "anatomi-menu-section--dis-macunlari",
+      "href": "/dis-macunlari",
+      "columns": [
+        [
+          "YENİ - İngiliz Karbonatlı Diş Macunu",
+          "YENİ - Doğal Hindistan Cevizi Özlü Diş Macunu",
+          "Doğal Aloe Vera Özlü Diş Macunu",
+          "Doğal Bambu Aktif Karbonlu Diş Macunu",
+          "Doğal Ceviz ve Ceviz Kabuğu Diş Macunu",
+          "Doğal Çam Özlü Diş Macunu",
+          "Doğal Himalaya Tuzlu Diş Macunu",
+          "Doğal Kakao ve Kahve Özlü Diş Macunu",
+          "Doğal Karabaş Otu, Lavanta ve Kekik Özlü Diş Macunu"
+        ],
+        [
+          "Doğal Karanfil Özlü Diş Macunu",
+          "Doğal Misvak Özlü Diş Macunu",
+          "Doğal Nane Özlü Diş Macunu",
+          "Doğal Zencefil Özlü Diş Macunu"
+        ]
+      ]
+    },
+    {
+      "title": "ÇOCUK DİŞ MACUNLARI",
+      "className": "anatomi-menu-section--cocuk-dis-macunlari",
+      "href": "/cocuk-dis-macunlari",
+      "columns": [
+        [
+          "Doğal Ananas Özlü 2-6 Yaş Çocuk Diş Macunu",
+          "Doğal Çilek Özlü 2-6 Yaş Çocuk Diş Macunu",
+          "Doğal Karadut Özlü 2-6 Yaş Diş Macunu",
+          "Doğal Karpuz Özlü 2-6 Yaş Çocuk Diş Macunu",
+          "Doğal Muz Özlü 2-6 Yaş Çocuk Diş Macunu"
+        ]
+      ]
+    }
+  ]
+}

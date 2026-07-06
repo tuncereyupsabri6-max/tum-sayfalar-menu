@@ -1,0 +1,38 @@
+{
+  "fallbackLinks": {},
+  "groups": [
+    {
+      "title": "PARFÜM",
+      "className": "anatomi-menu-section--parfum",
+      "href": "/parfum",
+      "columns": [
+        [
+          "Agar Wood Parfüm",
+          "Arose Oud Parfüm",
+          "BlackOud Parfüm",
+          "Deluxoud Parfüm",
+          "Efgalino Parfüm",
+          "Floriental Oud Parfüm",
+          "Great Smoke Parfüm",
+          "Leather Moon Parfüm",
+          "Oud Vonage Parfüm",
+          "Teryoud Parfüm"
+        ]
+      ]
+    },
+    {
+      "title": "PARFÜMLÜ KOLONYA",
+      "className": "anatomi-menu-section--parfumlu-kolonya",
+      "href": "/parfumlu-kolonya",
+      "columns": [
+        [
+          "Amboudest Oud Parfümlü Kolonya",
+          "Lamdbrouse Oud Parfümlü Kolonya",
+          "Montqueen Oud Parfümlü Kolonya",
+          "Mour Oud Parfümlü Kolonya",
+          "Velten Oud Parfümlü Kolonya"
+        ]
+      ]
+    }
+  ]
+}

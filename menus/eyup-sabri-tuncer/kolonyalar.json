@@ -4,24 +4,23 @@
     {
       "title": "KOLONYA",
       "className": "anatomi-menu-section--cologne",
+      "href": "/kolonyalar",
       "columns": [
         [
           "Mini Kolonyalar",
           "Amber Kolonyası",
           "Ayvalık Zeytin Çiçeği Kolonyası",
           "Bebek Kolonyası",
-          "Beyaz Çay Kolonyası",
           "Bodrum Mandalinası Kolonyası",
           "Çeşme Limonu Kolonyası",
           "Gardenya Kolonyası",
           "Hatıralar Kolonyası",
           "Hawaii Ananas Kolonyası",
-          "Japon Kiraz Çiçeği Kolonyası",
-          "OUD KOLONYASI",
-          "Klasik Limon Kolonyası",
-          "Lavanta Kolonyası"
+          "Japon Kiraz Çiçeği Kolonyası"
         ],
         [
+          "Klasik Limon Kolonyası",
+          "Lavanta Kolonyası",
           "Manolya Çiçeği Kolonyası",
           "Okyanus Kolonyası",
           "Paris Gecesi Kolonyası",
@@ -35,6 +34,7 @@
     {
       "title": "İSTANBUL'UN KOKULARI",
       "className": "anatomi-menu-section--istanbul",
+      "href": "/est-1923-istanbulun-kokulari",
       "columns": [
         [
           "Basilica Cistern",
@@ -57,6 +57,7 @@
     {
       "title": "EAU DE COLOGNE",
       "className": "anatomi-menu-section--eau-de-cologne",
+      "href": "/eau-de-cologne",
       "columns": [
         [
           "Amber",
@@ -74,7 +75,11 @@
           "Saffron Oud",
           "Tangerine"
         ],
-        ["Verbena Citrus", "White Tea", "Wild Fig"]
+        [
+          "Verbena Citrus",
+          "White Tea",
+          "Wild Fig"
+        ]
       ]
     }
   ]

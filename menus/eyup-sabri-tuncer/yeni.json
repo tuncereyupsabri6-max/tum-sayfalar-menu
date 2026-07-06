@@ -1,0 +1,20 @@
+{
+  "fallbackLinks": {},
+  "groups": [
+    {
+      "title": "YENİ",
+      "className": "anatomi-menu-section--yeni",
+      "href": "/yeni-gelen-urunler",
+      "columns": [
+        [
+          "YENİ | SPREY DEODORANT",
+          "YENİ - ÇOCUK DİŞ MACUNLARI",
+          "YENİ - İNGİLİZ KARBONATLI DİŞ MACUNU",
+          "YENİ - DOĞAL HİNDİSTAN CEVİZLİ DİŞ MACUNU",
+          "DOĞAL ZEYTİNYAĞLI KÖPÜK SABUN EKONOMİK BOY",
+          "BULAŞIK YIKAMA SIVISI"
+        ]
+      ]
+    }
+  ]
+}

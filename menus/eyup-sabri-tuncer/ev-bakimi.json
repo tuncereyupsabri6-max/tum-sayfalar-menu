@@ -1,0 +1,65 @@
+{
+  "fallbackLinks": {},
+  "columns": [
+    [
+      {
+        "title": "YENİ | BULAŞIK YIKAMA SIVISI",
+        "className": "anatomi-ev-section--bulasik-yikama",
+        "href": "https://www.eyupsabrituncer.com/bulasik-yikama-sivisi",
+        "items": [
+          "Bulaşık Matik",
+          "Elde Pratik"
+        ]
+      },
+      {
+        "title": "YÜZEY TEMİZLEYİCİ",
+        "className": "anatomi-ev-section--yuzey-temizleyici",
+        "href": "/temizleyici",
+        "items": [
+          "Çam Yağı - 5 Lt"
+        ]
+      },
+      {
+        "title": "MUTFAK SABUNU",
+        "className": "anatomi-ev-section--mutfak-sabunu",
+        "href": "/mutfak-sabunu",
+        "items": [
+          "Limon Mutfak Sabunu"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "ODA SPREYLERİ | GİZLİ BAHÇE",
+        "className": "anatomi-ev-section--oda-spreyi",
+        "href": "/oda-spreyi",
+        "items": [
+          "Aqua",
+          "Bahar Tazeliği",
+          "Hawaii Ananas",
+          "Japon Kiraz Çiçeği",
+          "Kavun",
+          "Nektarin",
+          "Okyanus Ferahlığı",
+          "Oto ve Oda Spreyi"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "ÇAMAŞIR YIKAMA SIVISI | SABUN MATİK",
+        "className": "anatomi-ev-section--camasir-yikama",
+        "href": "/camasir-yikama-sivisi",
+        "items": [
+          "Doğal Zeytinyağlı Bebek Çamaşır Yıkama Sıvısı"
+        ]
+      },
+      {
+        "title": "ÇUBUKLU KOKULAR",
+        "className": "anatomi-ev-section--cubuklu-kokular",
+        "href": "/cubuklu-oda-kokusu",
+        "items": []
+      }
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "fallbackLinks": {},
+  "groups": [
+    {
+      "title": "KOLONYA SETLERİ",
+      "className": "anatomi-menu-section--kolonya-setleri",
+      "href": "https://www.eyupsabrituncer.com/mini-kolonya-setleri",
+      "columns": [
+        [
+          "Mini Kolonyalar",
+          "Mini Kolonya - Set 1",
+          "Mini Kolonya - Set 2",
+          "Mini Kolonya - Set 3",
+          "Mini Kolonya - Oud Serisi",
+          "Mini Kolonya - Citrus Serisi",
+          "Mini Kolonya - Soul of İstanbul",
+          "Mini Kolonya - Scents of İstanbul",
+          "Mini Kolonya Kutulu Set - Oud",
+          "Mini Kolonya - Turkish Very Much",
+          "Mini Kolonya - The Scents Of Türki̇ye"
+        ]
+      ]
+    },
+    {
+      "title": "KİŞİSEL BAKIM SETLERİ",
+      "className": "anatomi-menu-section--kisisel-bakim-setleri",
+      "href": "/kisisel-bakim-setleri",
+      "columns": [
+        [
+          "Alaçatı Lavender",
+          "Ayvalık Olive Blossom",
+          "Ocean Breeze",
+          "White Tea",
+          "Millions Of Roses",
+          "Çeşme Lemon",
+          "Bodrum Mandarin",
+          "Pink Grapefruit",
+          "Verbena Citrus"
+        ]
+      ]
+    }
+  ]
+}

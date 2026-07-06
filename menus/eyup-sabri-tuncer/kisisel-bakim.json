@@ -5,6 +5,7 @@
       {
         "title": "YENİ | SPREY DEODORANT",
         "className": "anatomi-kisisel-section--spray",
+        "href": "/sprey-deodorant",
         "items": [
           "Active - Erkek Sprey Deodorant",
           "Sport - Erkek Sprey Deodorant",
@@ -13,22 +14,13 @@
           "Fresh - Kadın Sprey Deodorant",
           "Soft - Kadın Sprey Deodorant"
         ]
-      },
-      {
-        "title": "SABUN",
-        "className": "anatomi-kisisel-section--soap",
-        "items": [
-          "Sıvı Sabun",
-          "Sıvı Sabun | ARTISAN",
-          "Katı Sabun",
-          "Köpük Sabun"
-        ]
       }
     ],
     [
       {
         "title": "ROLL - ON DEODORANT",
         "className": "anatomi-kisisel-section--roll-on",
+        "href": "https://www.eyupsabrituncer.com/roll-on-deodorant",
         "items": [
           "Active - Erkek Roll On Deodorant",
           "Sport - Erkek Roll On Deodorant",
@@ -38,39 +30,55 @@
           "Soft - Kadın Roll On Deodorant",
           "Parfümsüz - Roll On Deodorant"
         ]
-      },
-      {
-        "title": "GÜL SULARI LOSYON VE KREM",
-        "className": "anatomi-kisisel-section--rose-cream",
-        "items": ["El ve Vücut Losyonu", "El ve Vücut Kremi"]
-      }
-    ],
-    [
-      {
-        "title": "VÜCUT BAKIM",
-        "className": "anatomi-kisisel-section--body-care",
-        "items": ["Duş Jeli", "El ve Vücut Peelingi Serisi"]
-      },
-      {
-        "title": "TIRAŞ KOLONYASI",
-        "className": "anatomi-kisisel-section--shaving-cologne",
-        "items": []
       }
     ],
     [
       {
         "title": "SAÇ BAKIM",
         "className": "anatomi-kisisel-section--hair-care",
-        "items": ["Şampuan", "Saç Kremi", "Frambuaz Saç Bakım Serisi"]
+        "href": "/sampuan-ve-sac-kremleri",
+        "items": [
+          "Şampuan",
+          "Saç Kremi",
+          "Frambuaz Saç Bakım Serisi"
+        ]
       },
       {
         "title": "BİTKİ SULARI | HİDROSOLLER",
         "className": "anatomi-kisisel-section--hydrosols",
+        "href": "/bitki-sulari",
         "items": [
           "Mistik Biberiye Suyu",
           "Mistik Defne Suyu",
           "Mistik Lavanta Suyu",
           "Mistik Gül Suyu"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "VÜCUT BAKIM",
+        "className": "anatomi-kisisel-section--body-care",
+        "href": "/vucut-bakimi",
+        "items": [
+          "Duş Jeli",
+          "Vücut Spreyi",
+          "El ve Vücut Kremi",
+          "El ve Vücut Losyonu",
+          "El ve Vücut Peelingi Serisi"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "SABUN",
+        "className": "anatomi-kisisel-section--soap",
+        "href": "/sabun",
+        "items": [
+          "Sıvı Sabun",
+          "Sıvı Sabun | ARTISAN",
+          "Katı Sabun",
+          "Köpük Sabun"
         ]
       }
     ]
