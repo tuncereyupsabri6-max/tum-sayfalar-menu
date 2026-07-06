@@ -1,0 +1,30 @@
+name: Purge jsDelivr cache
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "menus/**"
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Purge jsDelivr cache for menu files
+        run: |
+          BEFORE="${{ github.event.before }}"
+
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            FILES=$(find menus -type f)
+          else
+            FILES=$(git diff --name-only "$BEFORE" "${{ github.sha }}" -- menus/ || find menus -type f)
+          fi
+
+          for f in $FILES; do
+            echo "Purging $f"
+            curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" || true
+          done

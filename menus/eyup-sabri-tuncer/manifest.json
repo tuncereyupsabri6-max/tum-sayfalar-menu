@@ -1,0 +1,14 @@
+[
+  {
+    "id": "kolonyalar",
+    "menuLinkPath": "/kolonyalar",
+    "layout": "grouped",
+    "dataFile": "kolonyalar.json"
+  },
+  {
+    "id": "kisisel-bakim",
+    "menuLinkPath": "/kisisel-bakim",
+    "layout": "sectioned",
+    "dataFile": "kisisel-bakim.json"
+  }
+]

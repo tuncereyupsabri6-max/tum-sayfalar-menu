@@ -1,0 +1,83 @@
+{
+  "fallbackLinks": {},
+  "columns": [
+    [
+      {
+        "title": "YENİ | SPREY DEODORANT",
+        "className": "anatomi-kisisel-section--spray",
+        "items": [
+          "Active - Erkek Sprey Deodorant",
+          "Sport - Erkek Sprey Deodorant",
+          "Active - Kadın Sprey Deodorant",
+          "Floral - Kadın Sprey Deodorant",
+          "Fresh - Kadın Sprey Deodorant",
+          "Soft - Kadın Sprey Deodorant"
+        ]
+      },
+      {
+        "title": "SABUN",
+        "className": "anatomi-kisisel-section--soap",
+        "items": [
+          "Sıvı Sabun",
+          "Sıvı Sabun | ARTISAN",
+          "Katı Sabun",
+          "Köpük Sabun"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "ROLL - ON DEODORANT",
+        "className": "anatomi-kisisel-section--roll-on",
+        "items": [
+          "Active - Erkek Roll On Deodorant",
+          "Sport - Erkek Roll On Deodorant",
+          "Active - Kadın Roll On Deodorant",
+          "Floral - Kadın Roll On Deodorant",
+          "Fresh - Kadın Roll On Deodorant",
+          "Soft - Kadın Roll On Deodorant",
+          "Parfümsüz - Roll On Deodorant"
+        ]
+      },
+      {
+        "title": "GÜL SULARI LOSYON VE KREM",
+        "className": "anatomi-kisisel-section--rose-cream",
+        "items": ["El ve Vücut Losyonu", "El ve Vücut Kremi"]
+      }
+    ],
+    [
+      {
+        "title": "PERFUME JEWELS",
+        "className": "anatomi-kisisel-section--perfume-jewels",
+        "items": ["Vücut Spreyi", "El ve Vücut Kremi", "Duş Jeli"]
+      },
+      {
+        "title": "VÜCUT BAKIM",
+        "className": "anatomi-kisisel-section--body-care",
+        "items": ["Duş Jeli", "El ve Vücut Peelingi Serisi"]
+      },
+      {
+        "title": "TIRAŞ KOLONYASI",
+        "className": "anatomi-kisisel-section--shaving-cologne",
+        "items": []
+      }
+    ],
+    [
+      {
+        "title": "SAÇ BAKIM",
+        "className": "anatomi-kisisel-section--hair-care",
+        "items": ["Şampuan", "Saç Kremi", "Frambuaz Saç Bakım Serisi"]
+      },
+      {
+        "title": "BİTKİ SULARI | HİDROSOLLER",
+        "className": "anatomi-kisisel-section--hydrosols",
+        "items": [
+          "Mistik Biberiye Suyu",
+          "Mistik Defne Suyu",
+          "Mistik Lavanta Suyu",
+          "Mistik Gül Suyu"
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "fallbackLinks": {},
+  "groups": [
+    {
+      "title": "KOLONYA",
+      "className": "anatomi-menu-section--cologne",
+      "columns": [
+        [
+          "Mini Kolonyalar",
+          "Amber Kolonyası",
+          "Ayvalık Zeytin Çiçeği Kolonyası",
+          "Bebek Kolonyası",
+          "Beyaz Çay Kolonyası",
+          "Bodrum Mandalinası Kolonyası",
+          "Çeşme Limonu Kolonyası",
+          "Gardenya Kolonyası",
+          "Hatıralar Kolonyası",
+          "Hawaii Ananas Kolonyası",
+          "Japon Kiraz Çiçeği Kolonyası",
+          "OUD KOLONYASI",
+          "Klasik Limon Kolonyası",
+          "Lavanta Kolonyası"
+        ],
+        [
+          "Manolya Çiçeği Kolonyası",
+          "Okyanus Kolonyası",
+          "Paris Gecesi Kolonyası",
+          "Tütün Kolonyası",
+          "Verbena & Zinde Limon Kolonyası",
+          "Yağmur Ormanları Kolonyası",
+          "Yasemin Kolonyası"
+        ]
+      ]
+    },
+    {
+      "title": "İSTANBUL'UN KOKULARI",
+      "className": "anatomi-menu-section--istanbul",
+      "columns": [
+        [
+          "Basilica Cistern",
+          "Bosphorus",
+          "Egyptian Bazaar",
+          "Eyüp Sultan",
+          "Galata Tower",
+          "Golden Horn",
+          "Grand Bazaar",
+          "Hagia Sophia",
+          "Harem",
+          "Sultan Ahmet",
+          "Maiden's Tower",
+          "Topkapı Palace",
+          "Soul of İstanbul",
+          "Scents of İstanbul"
+        ]
+      ]
+    },
+    {
+      "title": "EAU DE COLOGNE",
+      "className": "anatomi-menu-section--eau-de-cologne",
+      "columns": [
+        [
+          "Amber",
+          "Alaçatı Lavender",
+          "Ayvalık Olive Blossom",
+          "Bodrum Mandarin",
+          "Cuban Tobacco",
+          "Çeşme Lemon",
+          "Indian Oud",
+          "Japanese Cherry Blossom",
+          "Millions Of Roses",
+          "Ocean Breeze",
+          "Paina",
+          "Pink Grapefruit",
+          "Saffron Oud",
+          "Tangerine"
+        ],
+        ["Verbena Citrus", "White Tea", "Wild Fig"]
+      ]
+    }
+  ]
+}
