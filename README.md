@@ -2,17 +2,22 @@
 
 Bu repo, sitede enjekte edilen mega menü script'lerinin (örn. `menu_alti_gorseller.js`)
 **içeriğini** barındırır. Script her sayfa yüklendiğinde bu repodaki JSON dosyalarını
-[jsDelivr](https://www.jsdelivr.com/) CDN üzerinden otomatik çeker ve menüyü ona göre
-kurar. Menüde bir sekme/link eklemek veya kaldırmak için artık siteye enjekte edilen
-koda dokunmaya ya da yazılımcıya ihtiyaç yok — bu repodaki ilgili JSON dosyasını
-düzenleyip `main` branch'ine push etmek yeterli.
+`raw.githubusercontent.com` üzerinden otomatik çeker ve menüyü ona göre kurar. Menüde
+bir sekme/link eklemek veya kaldırmak için artık siteye enjekte edilen koda dokunmaya
+ya da yazılımcıya ihtiyaç yok — bu repodaki ilgili JSON dosyasını düzenleyip `main`
+branch'ine push etmek yeterli.
 
-Bir dosya push'landıktan sonra `.github/workflows/purge-jsdelivr-cache.yml` otomatik
-çalışır ve jsDelivr cache'ini temizler; değişiklik genelde ~1 dakika içinde canlıya
-yansır. Action herhangi bir sebeple çalışmazsa jsDelivr cache'i kendiliğinden birkaç
-saat içinde yenilenir. Script'in ağ isteği başarısız olursa (GitHub/jsDelivr'a
-erişilemezse), enjekte edilen kod içindeki yedek (fallback) veriler kullanılır — menü
-hiçbir zaman tamamen kaybolmaz.
+`raw.githubusercontent.com` içeriği sabit 5 dakika (`max-age=300`) önbelleğe alır;
+push'tan sonra en geç 5 dakika içinde (script tarafındaki 3 dakikalık ek önbellekle
+birlikte toplamda en fazla ~8 dakika) canlıya yansır, ekstra bir action/purge adımına
+gerek yok. (Not: Daha önce jsDelivr CDN kullanılıyordu ama onun purge/cache davranışı
+güvenilmez çıktı — push sonrası eski içerik beklenenden çok daha uzun süre
+sunulmaya devam edebiliyordu; bu yüzden raw.githubusercontent.com'a geçildi.)
+
+Script'in ağ isteği tamamen başarısız olursa (GitHub'a hiç erişilemezse), enjekte
+edilen kod menüye **hiç dokunmaz** — sitenin kendi orijinal/native menüsü olduğu gibi
+kalır. Yani "yanlış/eski" bir menü göstermek yerine, ya doğru güncel menüyü gösterir
+ya da hiç karışmaz.
 
 ## Klasör yapısı
 
